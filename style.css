@@ -1,0 +1,27 @@
+.navbar-brand img{
+    width: 50px;
+    height: 50px;
+    border-radius: 40%;
+}
+.A img{
+    width: 350px;
+    height: 350px;
+}
+.B{
+    color: #00090c;
+    background-color: rgb(88, 213, 236);
+    text-align: center;
+}
+.n{
+   background-color: rgb(110, 171, 199);
+}
+.C img{
+    width: 50px;
+    height: 50px;
+    border-radius: 30px;
+}
+.D img{
+    width: 80px;
+    height: 80px;
+    border-radius:20px ;
+}
